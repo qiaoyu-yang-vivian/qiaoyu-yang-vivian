@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Qiaoyu Yang 👋
 
-<!--
-**qiaoyu-yang-vivian/qiaoyu-yang-vivian** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+M.Sc. student in Electrical Engineering and Information Technology at the Technical University of Munich (TUM), Germany.
 
-Here are some ideas to get you started:
+## About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Master's student at TUM
+- 🤖 Interested in Robotics, Control Systems and Embedded Systems
+- 💻 Python, C/C++, MATLAB, ROS, Linux
+- 📍 Based in Munich, Germany
+
+## Projects
+
+### [reBot B601 — Robotic Ping Pong](https://github.com/Yakamoz-27/rebot-b601-pingpong)
+
+A robotic arm project focused on ball balancing and bouncing.
+
+- **Role:** Project Contributor
+- **Language:** Python
+- **Topics:** Robotics, Robotic Manipulation and Control
+
+[View Repository →](https://github.com/Yakamoz-27/rebot-b601-pingpong)
